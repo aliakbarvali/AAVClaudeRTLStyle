@@ -1,0 +1,63 @@
+/* Stylus style for claude.ai - راست به چپ فارسی */
+@-moz-document domain("claude.ai") {
+
+@import url('https://cdn.jsdelivr.net/gh/rastikerdar/vazirmatn@v33.003/Vazirmatn-font-face.css');
+p,li,h1,h2,h3,h4,h5,h6 {
+    font-family: "Vazirmatn", "Vazir", sans-serif !important;
+}
+span,li,p,h1,h2,h3,h4,h5,h6{
+    direction:rtl; 
+      text-align: justify;
+
+}
+
+  body, 
+  [class*="font-"] {
+    font-family: "Vazirmatn", "IRANSans", "Tahoma", sans-serif !important;
+  }
+
+  /* راست‌چین کردن حباب‌های پیام (کاربر و کلود) */
+  div[data-testid="user-message"],
+  div[data-testid="user-message"] p,
+  div[data-testid="user-message"] li,
+  .prose,
+  .prose p,
+  .prose li,
+  .prose ul,
+  .prose ol {
+    direction: rtl !important;
+    text-align: right !important;
+  }
+
+  /* بلوک‌های کد را چپ‌چین نگه دار (برای خوانایی کد) */
+  .prose pre,
+  .prose code,
+  pre, code {
+    direction: ltr !important;
+    text-align: left !important;
+  }
+
+  /* راست‌چین کردن باکس ورودی پیام */
+  div[contenteditable="true"],
+  textarea,
+  .ProseMirror {
+    direction: rtl !important;
+    text-align: right !important;
+  }
+
+  /* تنظیم لیست‌ها برای نمایش صحیح در حالت راست‌چین */
+  .prose ul,
+  .prose ol {
+    padding-right: 1.5em !important;
+    padding-left: 0 !important;
+  }
+
+  /* تراز کردن آیکون‌های کنار پیام‌ها در صورت جابجایی */
+  .prose blockquote {
+    direction: rtl !important;
+    border-right: 3px solid #ccc !important;
+    border-left: none !important;
+    padding-right: 1em !important;
+    padding-left: 0 !important;
+  }
+}
